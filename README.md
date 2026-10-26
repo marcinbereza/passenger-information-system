@@ -7,6 +7,32 @@ W ramach pracy opracowano system umożliwiający pozyskiwanie danych rozkładowy
 
 Na podstawie opracowanego systemu przeprowadzono analizę możliwości podróży pomiędzy obszarami Polski, a właściwymi miastami wojewódzkimi w ramach scenariusza obejmującego poranny dojazd oraz popołudniowy powrót. Dla obu kierunków określono parametry podróży pozwalające na ich bezpośrednie porównanie. Uzyskane wyniki pokazały, że sama liczba dostępnych kursów nie przesądza o warunkach podróży. Istotne znaczenie ma również ich wzajemne skomunikowanie, a w szczególności możliwość wykorzystania kolejnych kursów do sprawnej realizacji przesiadek, co wpływa na czas oczekiwania i całkowity czas podróży. Analiza pozwoliła również wskazać przestrzenne różnice w dostępności transportowej pomiędzy poszczególnymi obszarami.
 
+## Prezentacja
+![Slide1](Slides/Slide1.PNG)
+![Slide2](Slides/Slide2.PNG)
+![Slide3](Slides/Slide3.PNG)
+![Slide4](Slides/Slide4.PNG)
+![Slide5](Slides/Slide5.PNG)
+![Slide6](Slides/Slide6.PNG)
+![Slide7](Slides/Slide7.PNG)
+![Slide8](Slides/Slide8.PNG)
+![Slide9](Slides/Slide9.PNG)
+![Slide10](Slides/Slide10.PNG)
+![Slide11](Slides/Slide11.PNG)
+![Slide12](Slides/Slide12.PNG)
+![Slide13](Slides/Slide13.PNG)
+![Slide14](Slides/Slide14.PNG)
+![Slide15](Slides/Slide15.PNG)
+![Slide16](Slides/Slide16.PNG)
+![Slide17](Slides/Slide17.PNG)
+![Slide18](Slides/Slide18.PNG)
+![Slide19](Slides/Slide19.PNG)
+![Slide20](Slides/Slide20.PNG)
+![Slide21](Slides/Slide21.PNG)
+![Slide22](Slides/Slide22.PNG)
+![Slide23](Slides/Slide23.PNG)
+![Slide24](Slides/Slide24.PNG)
+
 
 ## Uruchamianie projektu
 Projekt składa się z dwóch niezależnych modułów uruchomieniowych: modułu zasilania i przygotowania danych oraz modułu aplikacji internetowej. Oba korzystają z tej samej bazy danych, ale realizują odrębne zadania i mogą być uruchamiane niezależnie, w zależności od aktualnych potrzeb.
